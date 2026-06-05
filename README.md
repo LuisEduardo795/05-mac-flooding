@@ -35,6 +35,17 @@ degradando su funcionamiento a nivel de hub.
 - Scapy: `pip3 install scapy`
 - Privilegios root
 
+
+## Topologia de red
+<img width="499" height="341" alt="image" src="https://github.com/user-attachments/assets/1d265911-f48b-4bb0-9fe9-6cfd50e5361b" />
+
+| Dispositivo | Interfaz | IP |
+|---|---|---|
+| Ubuntu-Atacante | ens3 | 192.168.67.50/24 |
+| SW-Core | e0/0 - e0/1 | — |
+| Linux-Victima | ens3 | DHCP (víctima) |
+
+
 ---
 
 ## Funcionamiento del Script
